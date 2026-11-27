@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HostelCare - A smarter way to improve hostel and campus living.">
+    <title>HostelCare+ | Better Campus Living</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <a href="#home" class="logo"><span>H</span> HostelCare+</a>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#impact">Impact</a>
+        <a href="#issues">Track Issues</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <a href="#feedback" class="nav-button">Get Started ↗</a>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">CAMPUS SERVICES, REIMAGINED.</span>
+
+        <h1>Your campus.<br><span>Better every day.</span></h1>
+
+        <p>
+            A smarter way to connect students with hostel management.
+            Report problems, share feedback and make everyday campus
+            living better.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#feedback" class="btn">Share Feedback <span>→</span></a>
+            <a href="#issues" class="secondary-btn">Track an Issue ↗</a>
+        </div>
+
+        <div class="hero-note">✦ Your voice matters. Your feedback creates change.</div>
+    </div>
+
+    <div class="hero-visual">
+        <img src="https://happenings.lpu.in/wp-content/uploads/2024/09/Lovely-Professional-University-LPU-campus-1-scaled.jpg"
+             alt="Lovely Professional University Campus">
+
+        <div class="floating-card">
+            <span class="check-icon">✓</span>
+            <div>
+                <strong>Better campus living</strong>
+                <small>One report at a time.</small>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="impact">
+    <div><h2>1,248+</h2><p>Student Reports</p></div>
+    <div><h2>86%</h2><p>Issues Resolved</p></div>
+    <div><h2>4.2/5</h2><p>Service Rating</p></div>
+    <div><h2>42</h2><p>Active Issues</p></div>
+    <small>*Illustrative demonstration statistics.</small>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="intro">
+    <span class="eyebrow">INTRODUCING HOSTELCARE+</span>
+    <h2>From everyday problems<br>to <span>meaningful solutions.</span></h2>
+    <p>
+        HostelCare gives students a single platform to report hostel
+        issues, communicate their concerns and follow the progress
+        of their complaints.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">WHAT WE OFFER</span>
+            <h2>Everything that matters<br>to student living.</h2>
+        </div>
+        <p>From food quality to hostel maintenance, report the things that need attention.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <article class="service-card featured">
+            <span class="card-icon">🍽️</span>
+            <span class="card-number">01 / FOOD</span>
+            <h3>Mess & Food</h3>
+            <p>Food quality, hygiene, menu variety and meal timings.</p>
+            <button onclick="selectService('Mess / Food')">Report an issue →</button>
+        </article>
+
+        <article class="service-card">
+            <span class="card-icon">⌂</span>
+            <span class="card-number">02 / HOSTEL</span>
+            <h3>Maintenance</h3>
+            <p>Rooms, furniture, plumbing and electrical problems.</p>
+            <button onclick="selectService('Maintenance')">Report an issue →</button>
+        </article>
+
+        <article class="service-card">
+            <span class="card-icon">✧</span>
+            <span class="card-number">03 / HYGIENE</span>
+            <h3>Cleanliness</h3>
+            <p>Clean rooms, washrooms and common areas.</p>
+            <button onclick="selectService('Cleanliness')">Report an issue →</button>
+        </article>
+
+        <article class="service-card">
+            <span class="card-icon">⌁</span>
+            <span class="card-number">04 / NETWORK</span>
+            <h3>Wi-Fi & Internet</h3>
+            <p>Slow connections, network problems and outages.</p>
+            <button onclick="selectService('Wi-Fi / Internet')">Report an issue →</button>
+        </article>
+
+        <article class="service-card">
+            <span class="card-icon">◉</span>
+            <span class="card-number">05 / UTILITIES</span>
+            <h3>Water & Electricity</h3>
+            <p>Water supply interruptions and electrical faults.</p>
+            <button onclick="selectService('Water & Electricity')">Report an issue →</button>
+        </article>
+
+        <article class="service-card">
+            <span class="card-icon">◇</span>
+            <span class="card-number">06 / SECURITY</span>
+            <h3>Safety & Security</h3>
+            <p>Share concerns about campus safety and security.</p>
+            <button onclick="selectService('Safety & Security')">Report an issue →</button>
+        </article>
+
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="process">
+    <div class="section-heading centered">
+        <span class="eyebrow">SIMPLE PROCESS</span>
+        <h2>Four steps. <span>One better campus.</span></h2>
+    </div>
+
+    <div class="steps">
+        <div><b>01</b><h3>Report</h3><p>Share your problem through our feedback form.</p></div>
+        <div><b>02</b><h3>Review</h3><p>The concerned team reviews the complaint.</p></div>
+        <div><b>03</b><h3>Resolve</h3><p>Action is taken to address the problem.</p></div>
+        <div><b>04</b><h3>Verify</h3><p>Students can check the resolution status.</p></div>
+    </div>
+</section>
+
+<!-- ISSUE TRACKER -->
+<section class="section" id="issues">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">TRANSPARENCY & TRUST</span>
+            <h2>Your issues.<br><span>Their progress.</span></h2>
+        </div>
+        <p>Stay informed about your complaints with our simple issue tracking system.</p>
+    </div>
+
+    <div class="tracker-box">
+        <div class="tracker-top">
+            <div>
+                <span class="eyebrow">ISSUE TRACKER</span>
+                <h3>Track your complaint.</h3>
+            </div>
+            <span class="live-dot">● DEMO SYSTEM</span>
+        </div>
+
+        <div class="tracker-search">
+            <input type="text" id="issueId" placeholder="Enter issue ID, e.g. HC-1048">
+            <button class="btn" onclick="trackIssue()">Track Issue →</button>
+        </div>
+
+        <p id="issueResult"></p>
+
+        <div class="issue-list">
+            <div><span>HC-1048 · Food Quality</span><b class="progress">In Progress</b></div>
+            <div><span>HC-1041 · Water Supply</span><b class="resolved">Resolved</b></div>
+            <div><span>HC-1037 · Wi-Fi Issue</span><b class="received">Received</b></div>
+        </div>
+        <small class="demo-note">Sample issue records for demonstration.</small>
+    </div>
+</section>
+
+<!-- FEEDBACK -->
+<section class="feedback-section" id="feedback">
+    <div class="feedback-info">
+        <span class="eyebrow">YOUR VOICE MATTERS</span>
+        <h2>Let's make campus<br><span>better together.</span></h2>
+        <p>
+            Every improvement begins with someone speaking up.
+            Tell us what needs attention and help create a better
+            student experience.
+        </p>
+
+        <div class="trust-points">
+            <p>✓ Simple feedback submission</p>
+            <p>✓ Easy complaint tracking</p>
+            <p>✓ Anonymous reporting option</p>
+        </div>
+
+        <div class="quote">"Small feedback. Real change."</div>
+    </div>
+
+    <form id="feedbackForm">
+        <span class="eyebrow">STUDENT FEEDBACK FORM</span>
+        <h3>Tell us what's happening.</h3>
+
+        <label for="service">Select a service</label>
+        <select id="service" required>
+            <option value="">Choose a category</option>
+            <option>Mess / Food</option>
+            <option>Maintenance</option>
+            <option>Cleanliness</option>
+            <option>Wi-Fi / Internet</option>
+            <option>Water & Electricity</option>
+            <option>Safety & Security</option>
+            <option>Other</option>
+        </select>
+
+        <label for="location">Location</label>
+        <input type="text" id="location" placeholder="e.g. Block B, Room 214">
+
+        <label for="message">Describe your problem</label>
+        <textarea id="message" maxlength="500" required
+                  placeholder="Tell us how we can improve..."></textarea>
+
+        <div class="form-bottom">
+            <label class="anonymous">
+                <input type="checkbox" id="anonymous"> Submit anonymously
+            </label>
+            <small id="counter">0 / 500</small>
+        </div>
+
+        <button type="submit" class="btn submit-btn">Submit Feedback →</button>
+        <p id="success"></p>
+    </form>
+</section>
+
+<!-- FAQ -->
+<section class="section faq-section">
+    <div class="section-heading centered">
+        <span class="eyebrow">NEED HELP?</span>
+        <h2>Frequently asked <span>questions.</span></h2>
+    </div>
+
+    <div class="faq">
+        <div class="faq-item">
+            <button onclick="toggleFAQ(this)">Can I submit feedback anonymously? <span>+</span></button>
+            <p>Yes. Select the anonymous option while submitting your feedback.</p>
+        </div>
+
+        <div class="faq-item">
+            <button onclick="toggleFAQ(this)">How can I track my issue? <span>+</span></button>
+            <p>Enter your unique issue ID in the tracker to check its current status.</p>
+        </div>
+
+        <div class="faq-item">
+            <button onclick="toggleFAQ(this)">Who receives my feedback? <span>+</span></button>
+            <p>Feedback is intended for the concerned hostel and campus management teams.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL SECTION -->
+<section class="final-cta">
+    <span class="eyebrow">A BETTER CAMPUS STARTS HERE</span>
+    <h2>Your feedback.<br><span>Your campus. Your impact.</span></h2>
+    <a href="#feedback" class="btn">Share Your Feedback →</a>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <a href="#home" class="logo"><span>H</span> HostelCare+</a>
+    <p>Making student feedback visible, actionable and meaningful.</p>
+
+    <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#issues">Track Issues</a>
+        <a href="#feedback">Feedback</a>
+    </div>
+
+    <div class="team">
+        <p>PROJECT TEAM</p>
+        <h3>Arihant · Tushar · Charan Teja</h3>
+    </div>
+
+    <small>© 2026 HostelCare+ | CSE326 Project | Lovely Professional University</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
